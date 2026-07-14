@@ -1,0 +1,9 @@
+albumentationsx>=2.0
+timm>=1.0
+torch>=2.0
+torchvision
+numpy
+pandas
+matplotlib
+pillow
+tqdm

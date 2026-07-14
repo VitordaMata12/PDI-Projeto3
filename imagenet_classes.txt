@@ -1,0 +1,15 @@
+# Imagens
+
+Coloque as imagens em cada pasta, com no mínimo 10 por classe:
+
+| Pasta | Classe no ImageNet | Índice |
+|---|---|---|
+| `zebra/` | `zebra` | 340 |
+| `granny_smith/` | `Granny Smith` | 948 |
+| `lakeland_terrier/` | `Lakeland terrier` | 189 |
+
+Formatos aceitos: `.jpg`, `.jpeg`, `.png`, `.bmp`, `.webp`.
+Confira com: `python -m src.main check`
+
+Os nomes das classes em `src/config.py` precisam bater exatamente com
+`imagenet_classes.txt` — atenção ao `t` minúsculo em "Lakeland terrier".
